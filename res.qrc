@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Image/mute.png</file>
+        <file>Image/nextsong.png</file>
+        <file>Image/pause.png</file>
+        <file>Image/play.png</file>
+        <file>Image/presong.png</file>
+        <file>Image/voice.png</file>
+    </qresource>
+</RCC>
